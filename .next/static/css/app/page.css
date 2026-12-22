@@ -1,0 +1,127 @@
+/*!********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.3_react-dom@19.1.1_react@19.1.1__react@19.1.1_sass@1.92.1/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.3_react-dom@19.1.1_react@19.1.1__react@19.1.1_sass@1.92.1/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.3_react-dom@19.1.1_react@19.1.1__react@19.1.1_sass@1.92.1/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.3_react-dom@19.1.1_react@19.1.1__react@19.1.1_sass@1.92.1/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/app/page.module.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.page_main__akH3E {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+@media (max-width: 768px) {
+  .page_main__akH3E {
+    padding: 30px 20px;
+  }
+}
+.page_main__akH3E p {
+  line-height: 1.6667;
+  margin-bottom: 2rem;
+}
+.page_main__akH3E p:last-of-type {
+  margin-bottom: 0;
+}
+.page_main__akH3E ul {
+  margin-bottom: 2rem;
+}
+.page_main__akH3E ul li {
+  line-height: 1.6667;
+  color: var(--text-tertiary);
+}
+.page_main__akH3E ul:first-child li {
+  color: var(--text-secondary);
+}
+.page_main__akH3E ul:last-child li {
+  color: var(--text-blue);
+}
+
+.page_heading__KJko3 {
+  margin-bottom: 50px;
+}
+.page_heading__KJko3 h1,
+.page_heading__KJko3 h2,
+.page_heading__KJko3 h3 {
+  font-size: 1.18rem;
+}
+@media (min-width: 768px) {
+  .page_heading__KJko3 h1,
+  .page_heading__KJko3 h2,
+  .page_heading__KJko3 h3 {
+    font-size: 1.6667rem;
+  }
+}
+.page_heading__KJko3 h3 {
+  color: var(--text-secondary);
+}
+.page_heading__KJko3.page_nomargin__luNsg {
+  margin-bottom: 0;
+}
+
+.page_lists__QgjR2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-gap: 2rem;
+  gap: 2rem;
+  font-size: 0.8rem;
+}
+@media (min-width: 768px) {
+  .page_lists__QgjR2 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.page_lists__QgjR2 ul {
+  margin: 0;
+}
+
+.page_pens__a8ExR {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  grid-gap: 1rem;
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  .page_pens__a8ExR {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.page_screenshots__JgVJL {
+  display: grid;
+  grid-gap: 1rem;
+  gap: 1rem;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  margin-bottom: 2rem;
+}
+@media (min-width: 768px) {
+  .page_screenshots__JgVJL {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/.pnpm/next@15.5.3_react-dom@19.1.1_react@19.1.1__react@19.1.1_sass@1.92.1/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/.pnpm/next@15.5.3_react-dom@19.1.1_react@19.1.1__react@19.1.1_sass@1.92.1/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./node_modules/.pnpm/next@15.5.3_react-dom@19.1.1_react@19.1.1__react@19.1.1_sass@1.92.1/node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[7].use[4]!./node_modules/.pnpm/next@15.5.3_react-dom@19.1.1_react@19.1.1__react@19.1.1_sass@1.92.1/node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[7].use[5]!./src/components/Section/Section.module.scss ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.Section_section__gjwvr {
+  display: block;
+  position: relative;
+  padding: 110px 0;
+}
+.Section_section__gjwvr:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 50%;
+  height: 2px;
+  background: transparent;
+  border-top: 1px dashed var(--color-quartenary);
+}
+.Section_section__gjwvr.Section_noborder__O4aIK:after {
+  display: none;
+}
+@media (max-width: 768px) {
+  .Section_section__gjwvr {
+    padding: 40px 0;
+  }
+  .Section_section__gjwvr:after {
+    width: 100%;
+  }
+}

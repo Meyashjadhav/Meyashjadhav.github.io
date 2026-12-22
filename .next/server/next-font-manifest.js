@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{\"/Users/meyashjadhav/Documents/Personal Portfolio/Meyashjadhav.github.io/src/app/layout\":[\"static/media/c3bc380753a8436c-s.p.woff2\"]},\"appUsingSizeAdjust\":true,\"pagesUsingSizeAdjust\":false}"

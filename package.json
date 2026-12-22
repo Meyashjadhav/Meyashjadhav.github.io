@@ -1,5 +1,5 @@
 {
-  "name": "uixmatv2",
+  "name": "uixmat",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,25 +9,30 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "clsx": "^2.1.1",
-    "framer-motion": "^10.18.0",
-    "next": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "react-iframe": "^1.8.5",
-    "sass": "^1.92.1"
-  },
-  "engines": {
-    "node": ">=22.0.0",
-    "npm": ">=10.0.0"
+    "@splinetool/react-spline": "^2.2.3",
+    "@splinetool/runtime": "^0.9.132",
+    "framer-motion": "7.5.2",
+    "locomotive-scroll": "^4.1.4",
+    "next": "13.0.5",
+    "nprogress": "^0.2.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-icons": "^4.6.0",
+    "react-locomotive-scroll": "^0.2.2",
+    "sass": "^1.55.0"
   },
   "devDependencies": {
-    "@types/node": "latest",
-    "@types/react": "latest",
-    "@types/react-dom": "latest",
-    "eslint": "latest",
-    "eslint-config-next": "latest",
-    "typescript": "latest"
-  },
-  "packageManager": "pnpm@9.15.0+sha512.76e2379760a4328ec4415815bcd6628dee727af3779aaa4c914e3944156c4299921a89f976381ee107d41f12cfa4b66681ca9c718f0668fa0831ed4c6d8ba56c"
+    "@svgr/webpack": "^6.5.0",
+    "@types/node": "18.8.4",
+    "@types/nprogress": "^0.2.0",
+    "@types/react": "18.0.21",
+    "@types/react-dom": "^18.0.6",
+    "@typescript-eslint/eslint-plugin": "^5.40.0",
+    "@typescript-eslint/parser": "^5.40.0",
+    "eslint": "8.25.0",
+    "eslint-config-next": "13.0.5",
+    "eslint-config-prettier": "^8.5.0",
+    "prettier": "^2.7.1",
+    "typescript": "^4.8.4"
+  }
 }
