@@ -1,18 +1,33 @@
 {
-  "name": "personal-portfolio",
-  "version": "1.0.0",
+  "name": "uixmatv2",
+  "version": "0.1.0",
   "private": true,
-  "description": "Interactive transmission-style personal portfolio with typed-array particle physics, live text morphing, Web Audio synthesis, Swiss grid projects, interactive charts, notes reader, printable resume, command palette, and in-browser customizer.",
   "scripts": {
-    "start": "python3 -m http.server 4173",
-    "dev": "python3 -m http.server 4173"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
   },
-  "keywords": [
-    "portfolio",
-    "creative-coding",
-    "canvas-particles",
-    "web-audio",
-    "design-engineering"
-  ],
-  "license": "MIT"
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^10.18.0",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-iframe": "^1.8.5",
+    "sass": "^1.92.1"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "typescript": "latest"
+  },
+  "packageManager": "pnpm@9.15.0+sha512.76e2379760a4328ec4415815bcd6628dee727af3779aaa4c914e3944156c4299921a89f976381ee107d41f12cfa4b66681ca9c718f0668fa0831ed4c6d8ba56c"
 }
