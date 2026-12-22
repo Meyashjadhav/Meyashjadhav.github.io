@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#050507"/>
+  <radialGradient id="glow" cx="50%" cy="46%" r="55%">
+    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <path d="M0 490 Q180 410 340 465 T720 430 T1200 470 V630 H0 Z" fill="#101319" opacity="0.8"/>
+  <path d="M0 530 Q220 460 440 505 T900 475 T1200 520 V630 H0 Z" fill="#0b0d12"/>
+  <g fill="#f4f4f5" font-family="system-ui, -apple-system, sans-serif">
+    <text x="600" y="295" text-anchor="middle" font-size="96" font-weight="700" letter-spacing="-3">YASHODIP</text>
+    <text x="600" y="352" text-anchor="middle" font-size="24" fill="#9ca3af" font-family="monospace" letter-spacing="4">YASHODIP JADHAV · PORTFOLIO</text>
+  </g>
+</svg>
